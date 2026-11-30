@@ -43,6 +43,7 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
+    "@hacknock/lobster": "^0.6.0",
     "happy-dom": "^21.0.4",
     "typescript": "^6.0.0",
     "vite": "^8.3.4",
